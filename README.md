@@ -24,6 +24,9 @@
 - 😜 If you ever want to reach out to me to collaborate or iterate on any projects, here's my Gmail! nwachukwuchimdi10@gmail.com
 - ✅ Hope to make GREAT projects and websites together! With the power of AI!!!
 
+## MERRY CHRISTMAS AND HAPPY HOLIDAYS!!!!! 🎉🎊🎁🎄🎅🏼🎎❤️‍🔥
+<img width="5120" height="3200" alt="desktoplux" src="https://github.com/user-attachments/assets/6a81164c-0e8d-4ff3-a292-a5d9158ad8a9" />
+
 <img width="723" height="277" alt="Screenshot 2026-10-30 at 8 54 28 PM" src="https://github.com/user-attachments/assets/33d72e5b-efce-4863-9ea0-37a5363187f4" />
 
 👇👇👇👇👇
