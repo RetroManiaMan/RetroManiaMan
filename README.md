@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=#3cfb2b&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+KryptoBoltz+aka+RetroManiaMan!+👋;I'm+a+No+Code+Developer;Open+Source+Contributor)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=#13e400&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+KryptoBoltz+aka+RetroManiaMan!+👋;I'm+a+No+Code+Developer;Open+Source+Contributor)](https://git.io/typing-svg)
 ##
 
 - 👋 Hi, I’m @RetroManiaMan
