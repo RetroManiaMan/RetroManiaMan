@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+KryptoBoltz+aka+RetroManiaMan!+👋;I'm+a+No+Code+Developer;Open+Source+Contributor)](https://git.io/typing-svg)
 ##
-<img width="600" height="1" alt="RGB" src="https://github.com/user-attachments/assets/2daeddfa-dbc6-49e8-822f-da666df717e2" />
+  <img width="600" height="1" alt="RGB" src="https://github.com/user-attachments/assets/2daeddfa-dbc6-49e8-822f-da666df717e2" />
 
 
 - 👋 Hi, I’m @RetroManiaMan
