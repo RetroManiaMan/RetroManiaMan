@@ -1,6 +1,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+KryptoBoltz+aka+RetroManiaMan!+👋;I'm+a+No+Code+Developer;Open+Source+Contributor)](https://git.io/typing-svg)
 ##
 
+https://private-user-images.githubusercontent.com/74038190/240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY0MzQ1MzUsIm5iZiI6MTc5NjQzNDIzNSwicGF0aCI6Ii83NDAzODE5MC8yNDA5MDYwOTMtOWJlNGQzNDQtNjc4Mi00NjFhLWI1YTYtMzJhMDdiZjdiMzRlLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjA1VDAxMzAzNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJlZjBiZjc2Mjc2OGIzOGI3ODgwNGY2NzAxYjE3Y2U3YmE4YWY4MTRmY2RhNWQ2NWYxYTI2MDFhM2MxNzA5NjgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.lhmupjKVo2w-hGci1vPeI8SEsQIzGl898ofWPwpylwg
+
 - 👋 Hi, I’m @RetroManiaMan
   
 - 💼 I am currently working on creating a company called Systematic Technologies Incorporated Innovational Studios, also known as S.T.I.I.S!
