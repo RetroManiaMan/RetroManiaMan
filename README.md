@@ -1,7 +1,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hey+there!+I'm+KryptoBoltz+aka+RetroManiaMan!+👋;I'm+a+No+Code+Developer;Open+Source+Contributor)](https://git.io/typing-svg)
-##
+<p align="center">
   <img width="600" height="1" alt="RGB" src="https://github.com/user-attachments/assets/2daeddfa-dbc6-49e8-822f-da666df717e2" />
-
+</p> 
+<p align="center">
+  <img width="940" height="540" alt="Citylife" src="https://github.com/user-attachments/assets/f667d1b5-a582-4596-af27-1528ea141942" />
+</p> 
+  
 
 - 👋 Hi, I’m @RetroManiaMan
   
