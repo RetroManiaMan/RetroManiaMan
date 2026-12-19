@@ -33,11 +33,10 @@
 ## MERRY CHRISTMAS AND HAPPY HOLIDAYS!!!!! 🎉🎊🎁🎄🎅🏼🎎❤️‍🔥
 <img width="5120" height="3200" alt="desktoplux" src="https://github.com/user-attachments/assets/6a81164c-0e8d-4ff3-a292-a5d9158ad8a9" />
 
-## IT'S HEEERRRREE DSN, My Chrome Extension's website is now officially deployed on Vercel!
-<img width="1084" height="779" alt="Screenshot 2026-12-19 at 3 52 41 PM" src="https://github.com/user-attachments/assets/35fdd9b2-1498-4c20-8127-8bbec04f393c" />
+## IT'S HEEERRRREE! DSN's official website is now officially deployed on Vercel!
+<img width="568" height="349" alt="Screenshot 2026-12-19 at 3 56 51 PM" src="https://github.com/user-attachments/assets/60f5be90-8ce9-4e37-b5f0-6e52997807af" />
 
 **Check it out here: https://dsn-notchland.vercel.app/**
-
 👇👇👇👇👇
 <!---
 RetroManiaMan/RetroManiaMan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
